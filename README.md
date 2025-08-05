@@ -1,0 +1,1 @@
+# 72shohada.github.io
